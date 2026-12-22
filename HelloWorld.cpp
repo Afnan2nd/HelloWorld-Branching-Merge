@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-   cout << "Hello from firstBranch!" << endl;
+    cout << "Hello from both branches!" << endl;
 
     return 0;
 }
